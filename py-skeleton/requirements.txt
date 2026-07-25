@@ -4,3 +4,5 @@ folium
 requests
 pandas
 geopy
+scipy
+numpy
